@@ -7,7 +7,7 @@ Lina Raji <br>
 Hiba Idrissi
 
 # Client:
-name: 
+name: <br>
 Customer affiliation: <br>
 Customer email: <br>
 
