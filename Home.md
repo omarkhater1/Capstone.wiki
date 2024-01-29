@@ -7,9 +7,14 @@ Lina Raji <br>
 Hiba Idrissi
 
 # Client:
-name: <br>
-Customer affiliation: <br>
-Customer email: <br>
+name: Husam Khater <br>
+Customer affiliation: Owner of FitLynk <br>
+Customer email: husam.khater@gmail.com <br>
 
 # Description and goals:
+Help with the implementation of new features, including: <br>
+Redesigning and implementing the datacards of services <br>
+Redesign and implement the default facility profiles <br>
+Integrating NFT/ crypto system into both the web and mobile versions of the app <br>
+
 
