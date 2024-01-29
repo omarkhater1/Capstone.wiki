@@ -16,5 +16,6 @@ Help with the implementation of new features, including: <br>
 Redesigning and implementing the datacards of services <br>
 Redesign and implement the default facility profiles <br>
 Integrating NFT/ crypto system into both the web and mobile versions of the app <br>
+(And more to be confirmed)
 
 
