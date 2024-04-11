@@ -40,7 +40,7 @@ During the first semester, we encountered several challenges:
 
 2. **Understanding Technical Aspects**: Initially, grasping the technicalities of a large and established project like Fitlynk was difficult. We addressed this by dividing the project into smaller, more manageable sections and focusing on one at a time.
 
-3. **Progress Pace**: Our goal to start coding in the first semester was not met. This was due to the initial time required to set up and understand the project's scope fully.
+3. **Progress Pace**: Our goal to start coding in the first semester wasn't achieved because the client prioritized a thorough product analysis, which involved creating multiple detailed reports. While this focus did slow our progress, we were pleased with the valuable insights gained during this learning-intensive process.
 
 ## Documents Produced
 
