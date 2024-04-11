@@ -37,7 +37,7 @@ Based on the context you've provided, here's a draft for your GitHub Wiki page s
 
 During the first semester, we encountered several challenges:
 
-1. **Time Zone Differences**: With our client based in Dubai and our team in Ottawa, scheduling meetings was challenging. We overcame this by setting a fixed weekly meeting time that was feasible for all parties.
+1. **Time Zone Differences**: With our client based in Dubai and our team in Ottawa, scheduling meetings was challenging. We overcame this by setting a fixed biweekly meeting time that was feasible for all parties.
 
 2. **Understanding Technical Aspects**: Initially, grasping the technicalities of a large and established project like Fitlynk was difficult. We addressed this by dividing the project into smaller, more manageable sections and focusing on one at a time.
 
@@ -72,7 +72,7 @@ We produced 9 reports that the client requested in order to take us through the 
 
 ## Plan for the Second Semester
 
-Our plan is to start coding right after the finals period, and we will continue working on the project throughout the whole summer as well as the next fall semester. We are doing this to guarantee a fully functional application that meets the client's expectations by the end of the fall semester
+Our plan is to start developing the planned implementations accordingly after winter exams, and we will continue working on the project throughout the summer as well as the next fall semester. We are doing this to guarantee a fully functional application that meets the client's expectations by the end of the fall semester
 
 
 
