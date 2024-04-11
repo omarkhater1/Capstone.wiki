@@ -26,11 +26,11 @@ Based on the context you've provided, here's a draft for your GitHub Wiki page s
 
 ## Team Contributions
 
-| Member | Role | Contributions | Estimated Time Spent |
-|--------|------|---------------|----------------------|
-| Omar   | Developer | Focused on the RunMate App | 120 hours |
-| Lina   | Developer | Worked on the Exercice App. | 120 hours |
-| Hiba   | Developer | Concentrated on MyDiet App. | 120 hours |
+| Member | Role | Contributions |
+|--------|------|---------------|
+| Omar   | Developer | Focused on the RunMate App | 
+| Lina   | Developer | Worked on the Exercice App. | 
+| Hiba   | Developer | Concentrated on MyDiet App. |
 
 ## Issues and Resolutions
 
@@ -52,8 +52,7 @@ We produced 9 reports that the client requested in order to take us through the 
 
 ## Plan for the Second Semester
 
-For the second semester, our primary focus is to dive into the coding phase immediately. Each team member will be responsible for developing their respective applications, focusing on bug fixes and adding new functionalities. Omar will enhance the backend integration, Lina will improve the UI/UX design, and Hiba will strengthen the database and security features. Our goal is to have a working prototype by the mid of the semester and a beta version ready for testing by the end.
-
+Our plan is to start coding right after the finals period, and we will continue working on the project throughout the whole summer as well as the next fall semester. We are doing this to guarantee a fully functional application that meets the client's expectations by the end of the fall semester
 
 
 
