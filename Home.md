@@ -26,11 +26,12 @@ Based on the context you've provided, here's a draft for your GitHub Wiki page s
 
 ## Team Contributions
 
-| Member | Role | Contributions |Time spent |
-|--------|------|---------------|
-| Omar   | Developer | working on the RunMate App | 30 hours | 
-| Lina   | Developer | Working on the Exercice App. |  30 hours|
-| Hiba   | Developer | working on MyDiet App. | 30 hours |
+
+| Member | Role      | Contributions             | Time spent |
+|--------|-----------|---------------------------|------------|
+| Omar   | Developer | Working on the RunMate App| 30 hours   |
+| Lina   | Developer | Working on the Exercise App| 30 hours  |
+| Hiba   | Developer | Working on the MyDiet App  | 30 hours  |
 
 ## Issues and Resolutions
 
