@@ -29,9 +29,9 @@ Based on the context you've provided, here's a draft for your GitHub Wiki page s
 
 | Member | Role      | Contributions             | Time spent |
 |--------|-----------|---------------------------|------------|
-| Omar   | Developer | Working on the RunMate App| 30 hours   |
-| Lina   | Developer | Working on the Exercise App| 30 hours  |
-| Hiba   | Developer | Working on the MyDiet App  | 30 hours  |
+| Omar   | Developer | Working on the RunMate App| 50 hours   |
+| Lina   | Developer | Working on the Exercise App| 50 hours  |
+| Hiba   | Developer | Working on the MyDiet App  | 50 hours  |
 
 ## Issues and Resolutions
 
