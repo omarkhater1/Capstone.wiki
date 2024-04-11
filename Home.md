@@ -51,7 +51,7 @@ During the first semester, we encountered several challenges:
   - [Omar's Report](https://github.com/omarkhater1/Capstone/blob/main/Deliverable1/FitlynkMyFitnessReport%20-%20Omar.pdf)
 
 ### Deliverable 2: User Experience Report
-- **Report Description:** At this stage, the team decided to focus on one app and produced a user experience report for that app.
+- **Report Description:** At this stage, each member of the team  decided to focus on one app and produced a user experience report for that app.
   - [Lina's Report](https://github.com/omarkhater1/Capstone/blob/main/Deliverable2/FitlynkUserExperienceReport%20-%20Lina.pdf)
   - [Hiba's Report](https://github.com/omarkhater1/Capstone/blob/main/Deliverable2/FitLynkUserExperienceReport_Hiba.pdf)
   - [Omar's Report](https://github.com/omarkhater1/Capstone/blob/main/Deliverable2/FitLynkUserExperienceReport%20-%20Omar.pdf)
