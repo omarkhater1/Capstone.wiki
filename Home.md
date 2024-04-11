@@ -28,9 +28,9 @@ Based on the context you've provided, here's a draft for your GitHub Wiki page s
 
 | Member | Role | Contributions | Estimated Time Spent |
 |--------|------|---------------|----------------------|
-| Omar   | Developer | Focused on the backend development and integration with social media APIs. | 120 hours |
-| Lina   | Developer | Worked on the user interface and experience design, ensuring accessibility and usability. | 120 hours |
-| Hiba   | Developer | Concentrated on database management and security aspects of the platform. | 120 hours |
+| Omar   | Developer | Focused on the RunMate App | 120 hours |
+| Lina   | Developer | Worked on the Exercice App. | 120 hours |
+| Hiba   | Developer | Concentrated on MyDiet App. | 120 hours |
 
 ## Issues and Resolutions
 
