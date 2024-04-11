@@ -48,7 +48,7 @@ During the first semester, we encountered several challenges:
 
 ## First Semester Achievements
 
-While we did not start the coding phase as planned, significant progress was made in understanding the project's scope, setting up necessary tools, and planning. This foundational work is crucial for the success of the subsequent phases.
+We produced 9 reports that the client requested in order to take us through the process of product analysis. While we did not start the coding phase as planned, significant progress was made in understanding the project's scope, setting up necessary tools, and planning. This foundational work is crucial for the success of the subsequent phases.
 
 ## Plan for the Second Semester
 
