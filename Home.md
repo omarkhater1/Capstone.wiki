@@ -26,11 +26,11 @@ Based on the context you've provided, here's a draft for your GitHub Wiki page s
 
 ## Team Contributions
 
-| Member | Role | Contributions |
+| Member | Role | Contributions |Time spent |
 |--------|------|---------------|
-| Omar   | Developer | working on the RunMate App | 
-| Lina   | Developer | Working on the Exercice App. | 
-| Hiba   | Developer | working on MyDiet App. |
+| Omar   | Developer | working on the RunMate App | 30 hours | 
+| Lina   | Developer | Working on the Exercice App. |  30 hours|
+| Hiba   | Developer | working on MyDiet App. | 30 hours |
 
 ## Issues and Resolutions
 
@@ -43,6 +43,20 @@ During the first semester, we encountered several challenges:
 3. **Progress Pace**: Our goal to start coding in the first semester wasn't achieved because the client prioritized a thorough product analysis, which involved creating multiple detailed reports. While this focus did slow our progress, we were pleased with the valuable insights gained during this learning-intensive process.
 
 ## Documents Produced
+delivrable 1  : Issue identification ( each one of us produced a report that showcased the issued for the runmate, exercice and diet app ) 
+Lina's report  : https://github.com/omarkhater1/Capstone/blob/main/Deliverable1/FitlynkMyFitnessReport%20-%20Lina.pdf
+Hiba's report : https://github.com/omarkhater1/Capstone/blob/main/Deliverable1/FitlynkMyFitnessReport-Hiba.pdf
+Omar's report : https://github.com/omarkhater1/Capstone/blob/main/Deliverable1/FitlynkMyFitnessReport%20-%20Omar.pdf
+
+delivrable 2  : User experience report ( at this stage we all decided to choose one app that we will focus on and produced a user experience report fot that app)  
+Lina's report  : https://github.com/omarkhater1/Capstone/blob/main/Deliverable2/FitlynkUserExperienceReport%20-%20Lina.pdf
+Hiba's report : https://github.com/omarkhater1/Capstone/blob/main/Deliverable2/FitLynkUserExperienceReport_Hiba.pdf
+Omar's report : https://github.com/omarkhater1/Capstone/blob/main/Deliverable2/FitLynkUserExperienceReport%20-%20Omar.pdf
+
+Delivrable 3: phases of implementation 
+Lina's report  : https://github.com/omarkhater1/Capstone/blob/main/Deliverable%203/FitLynk_phases_of_implementation%20_ExerciceApp.pdf
+Hiba's report : https://github.com/omarkhater1/Capstone/blob/main/Deliverable%203/FitLynk_phases_of_implementation_myDietApp.pdf
+Omar's report : https://github.com/omarkhater1/Capstone/blob/main/Deliverable%203/D3_OmarKhater.pdf
 
 
 
