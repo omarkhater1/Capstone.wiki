@@ -28,9 +28,9 @@ Based on the context you've provided, here's a draft for your GitHub Wiki page s
 
 | Member | Role | Contributions |
 |--------|------|---------------|
-| Omar   | Developer | Focused on the RunMate App | 
-| Lina   | Developer | Worked on the Exercice App. | 
-| Hiba   | Developer | Concentrated on MyDiet App. |
+| Omar   | Developer | working on the RunMate App | 
+| Lina   | Developer | Working on the Exercice App. | 
+| Hiba   | Developer | working on MyDiet App. |
 
 ## Issues and Resolutions
 
