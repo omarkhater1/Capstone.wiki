@@ -18,7 +18,7 @@ Redesign and implement the default facility profiles <br>
 Integrating NFT/ crypto system into both the web and mobile versions of the app <br>
 (And more to be confirmed).
 
-Based on the context you've provided, here's a draft for your GitHub Wiki page summarizing your team's work on the Fitlynk project:
+
 
 ---
 
