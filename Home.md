@@ -167,15 +167,9 @@ Daily Calories = 1476.153 × 1.55 = 2287.037 (rounded to 2287 kcal)
 ### **Backend Logic**
 1. The app uses the Harris-Benedict equation implemented as a function in the backend.
 2. The user's input data is validated before calculation.
-3. Activity level multipliers are pre-defined constants in the application.
 
 ### **Frontend Integration**
 - The calculated value is dynamically displayed in the **Daily Calorie Intake** section of the UI.
-- If any input data is missing or invalid, the app prompts the user to provide the necessary details.
-
-### **Error Handling**
-- Invalid inputs (e.g., negative height or weight) are rejected with appropriate error messages.
-- If data is incomplete, the calculation function is not triggered.
 
 ---
 
@@ -185,12 +179,9 @@ Daily Calories = 1476.153 × 1.55 = 2287.037 (rounded to 2287 kcal)
 - Verify the accuracy of the BMR calculation for various input combinations.
 - Test different activity levels to ensure correct adjustments.
 
-### **Edge Case Testing**
-- Handle extreme input values (e.g., unusually high or low height/weight).
-- Verify proper behavior when inputs are missing or invalid.
 
 ### **Integration Tests**
-- Ensure the calorie calculation integrates seamlessly with other app components, such as user profiles and diet plans.
+- Ensure the calorie calculation integrates seamlessly with other app components, such as user profiles.
 
 ---
 
@@ -198,9 +189,5 @@ Daily Calories = 1476.153 × 1.55 = 2287.037 (rounded to 2287 kcal)
 - The Harris-Benedict equation provides an estimate and may not account for individual metabolic differences.
 - Users must accurately input their data for reliable results.
 
----
 
-## **Conclusion**
-
-The daily calorie calculation is a cornerstone of the MyDiet app, offering personalized dietary recommendations based on scientific formulas. By integrating user inputs with the BMR and activity level adjustments, the app provides accurate and actionable insights to help users achieve their dietary goals.
 
