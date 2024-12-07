@@ -79,8 +79,10 @@ Our plan is to start developing the planned implementations accordingly after wi
 ## October Change in Requirements
 In October, the client decided to change the requirements of the project. The new focus was solely on the MyDiet application since the client wanted to push it to production as soon as possible. This change meant that our group was tasked with focusing exclusively on developing the MyDiet app.
 
-## Team Effort and Mob Programming
+## Team Effort, Integration, and Mob Programming
 From October to December, our team worked very hard together to develop the MyDiet app, following the designs created during the first semester. Given the tight deadline, we opted for a mob programming strategy to collaboratively work on most of the key features and solve the majority of issues as a team. This approach ensured equal contribution from all members and allowed us to tackle challenges more efficiently.
+
+A significant part of the work involved integrating the MyDiet app into the existing FitLynk system. This integration required careful consideration to ensure compatibility with other applications and features within FitLynk. However, the integration code could not be pushed to our personal GitHub repository because it included sensitive components and code for other parts of FitLynk, for which we did not have the client's permission to share. We adhered strictly to these guidelines to maintain confidentiality and respect the ownership of the overall system.
 
 ## Progress and Outcome
 While the app is not yet 100% functional, the client understood the constraints of our tight deadline. Our primary goal was to develop as much of the app as possible before the code freeze, and we made significant progress in implementing key featureand tackling most issues
