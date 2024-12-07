@@ -127,23 +127,6 @@ The calculated BMR is adjusted based on the user's **activity level**. This adju
 
 #### **Formula for Daily Calorie Needs**:
 
-
----
-
-### 2. **Activity Level Adjustment**
-
-The calculated BMR is adjusted based on the user's **activity level**. This adjustment factors in calories burned during daily activities and exercise. The activity multipliers are as follows:
-
-| **Activity Level**            | **Multiplier** |
-|-------------------------------|----------------|
-| Sedentary (little to no exercise) | `1.2`        |
-| Lightly active (light exercise 1-3 days/week) | `1.375`    |
-| Moderately active (exercise 3-5 days/week)   | `1.55`     |
-| Very active (hard exercise 6-7 days/week)    | `1.725`    |
-| Extra active (very hard exercise/physical job) | `1.9`      |
-
-#### **Formula for Daily Calorie Needs**:
-
 Daily Calories = BMR × Activity Level Multiplier
 
 
