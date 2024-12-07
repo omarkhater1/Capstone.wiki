@@ -90,3 +90,134 @@ While the app is not yet 100% functional, the client understood the constraints 
 ## Summary
 Despite the challenges of a compressed timeline and changing project scope, our team successfully delivered a mostly functional version of the MyDiet app. This achievement reflects our dedication, teamwork, and adaptability to meet the client's new requirements and priorities.
 
+# **Daily Calorie Calculation Documentation**
+
+## **Introduction**
+
+The **daily calorie calculation** in the MyDiet app is designed to provide users with personalized nutritional recommendations. It calculates the recommended daily calorie intake based on the user's Basal Metabolic Rate (BMR) and their chosen activity level. This document outlines the process, formula, and logic used for the calculation.
+
+---
+
+## **How the Calculation Works**
+
+### 1. **Basal Metabolic Rate (BMR) Calculation**
+
+The BMR is calculated using the **Harris-Benedict Equation**, which estimates the number of calories a person burns at rest to maintain basic bodily functions (e.g., breathing, circulation).
+
+#### **Formula for BMR**:
+- For **men**:
+BMR = 88.362 + (13.397 × weight (kg)) + (4.799 × height (cm)) - (5.677 × age (years))
+- For **women**:
+BMR = 447.593 + (9.247 × weight (kg)) + (3.098 × height (cm)) - (4.330 × age (years))
+
+
+---
+
+### 2. **Activity Level Adjustment**
+
+The calculated BMR is adjusted based on the user's **activity level**. This adjustment factors in calories burned during daily activities and exercise. The activity multipliers are as follows:
+
+| **Activity Level**            | **Multiplier** |
+|-------------------------------|----------------|
+| Sedentary (little to no exercise) | `1.2`        |
+| Lightly active (light exercise 1-3 days/week) | `1.375`    |
+| Moderately active (exercise 3-5 days/week)   | `1.55`     |
+| Very active (hard exercise 6-7 days/week)    | `1.725`    |
+| Extra active (very hard exercise/physical job) | `1.9`      |
+
+#### **Formula for Daily Calorie Needs**:
+
+
+---
+
+### 2. **Activity Level Adjustment**
+
+The calculated BMR is adjusted based on the user's **activity level**. This adjustment factors in calories burned during daily activities and exercise. The activity multipliers are as follows:
+
+| **Activity Level**            | **Multiplier** |
+|-------------------------------|----------------|
+| Sedentary (little to no exercise) | `1.2`        |
+| Lightly active (light exercise 1-3 days/week) | `1.375`    |
+| Moderately active (exercise 3-5 days/week)   | `1.55`     |
+| Very active (hard exercise 6-7 days/week)    | `1.725`    |
+| Extra active (very hard exercise/physical job) | `1.9`      |
+
+#### **Formula for Daily Calorie Needs**:
+
+Daily Calories = BMR × Activity Level Multiplier
+
+
+---
+
+### 3. **Input Data Requirements**
+
+The following data is required from the user to calculate daily calorie needs:
+- **Age**: In years (integer).
+- **Gender**: Male or female.
+- **Height**: In centimeters (integer).
+- **Weight**: In kilograms (integer).
+- **Activity Level**: User-selected option from the predefined levels.
+
+---
+
+### 4. **Example Calculation**
+
+**Scenario:**
+- **Gender**: Female  
+- **Age**: 30 years  
+- **Height**: 165 cm  
+- **Weight**: 70 kg  
+- **Activity Level**: Moderately active  
+
+**Step 1: Calculate BMR**  
+
+BMR = 447.593 + (9.247 × 70) + (3.098 × 165) - (4.330 × 30) BMR = 447.593 + 647.29 + 511.17 - 129.9 = 1476.153
+
+**Step 2: Adjust for Activity Level**  
+Daily Calories = 1476.153 × 1.55 = 2287.037 (rounded to 2287 kcal)
+
+
+---
+
+## **Implementation Details**
+
+### **Backend Logic**
+1. The app uses the Harris-Benedict equation implemented as a function in the backend.
+2. The user's input data is validated before calculation.
+3. Activity level multipliers are pre-defined constants in the application.
+
+### **Frontend Integration**
+- The calculated value is dynamically displayed in the **Daily Calorie Intake** section of the UI.
+- If any input data is missing or invalid, the app prompts the user to provide the necessary details.
+
+### **Error Handling**
+- Invalid inputs (e.g., negative height or weight) are rejected with appropriate error messages.
+- If data is incomplete, the calculation function is not triggered.
+
+---
+
+## **Testing the Calculation**
+
+### **Unit Tests**
+- Verify the accuracy of the BMR calculation for various input combinations.
+- Test different activity levels to ensure correct adjustments.
+
+### **Edge Case Testing**
+- Handle extreme input values (e.g., unusually high or low height/weight).
+- Verify proper behavior when inputs are missing or invalid.
+
+### **Integration Tests**
+- Ensure the calorie calculation integrates seamlessly with other app components, such as user profiles and diet plans.
+
+---
+
+## **Known Limitations**
+- The Harris-Benedict equation provides an estimate and may not account for individual metabolic differences.
+- Users must accurately input their data for reliable results.
+
+---
+
+## **Conclusion**
+
+The daily calorie calculation is a cornerstone of the MyDiet app, offering personalized dietary recommendations based on scientific formulas. By integrating user inputs with the BMR and activity level adjustments, the app provides accurate and actionable insights to help users achieve their dietary goals.
+
