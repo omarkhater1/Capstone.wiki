@@ -1,5 +1,5 @@
 # Capstone
-#SEG 4910/11 Capstone Project 2024
+# SEG 4910/11 Capstone Project 2024
 
 # Fitlynk Project Wiki Summary - First Semester
 
